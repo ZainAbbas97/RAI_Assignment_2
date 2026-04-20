@@ -1,0 +1,8 @@
+.DS_Store
+main.ipynb
+scripts/
+res-assignment-2-main/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/
